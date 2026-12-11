@@ -1,0 +1,4 @@
+.quota-unchained-pkgs/
+*.bak-*
+node_modules/
+*.log
